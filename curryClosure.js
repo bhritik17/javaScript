@@ -11,3 +11,4 @@ function curryOuter(x){
 }
 
 console.log(curryOuter(5)(6));         
+
