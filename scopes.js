@@ -36,6 +36,7 @@ Now, JS Code runs in two phases:
 Phase 1: Compilation and Scope Resolution Phase
 Phase 2: Interpretation or execution phase
 
+// notes
 
 */
 
