@@ -1,5 +1,8 @@
 /*
 
+
+//
+
 JS PILLARS :
 
 Scopes and Closure
