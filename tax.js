@@ -2,3 +2,5 @@
 // and returns the amount of tax to be paid. Use a closure to handle different tax rates 
 // based on income ranges. Test the function with various incomes
 
+// 
+
