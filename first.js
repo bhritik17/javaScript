@@ -20,3 +20,4 @@ console.log(y);
 
 
 console.log(typeof(letx));
+
