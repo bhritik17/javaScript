@@ -6,3 +6,4 @@
 const y = (x) =>  x*x;
 
 console.log(y(6));
+
