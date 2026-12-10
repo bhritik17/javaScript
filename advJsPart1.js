@@ -40,7 +40,14 @@ Use the call method to make person2 introduce itself using the introduce functio
 
 */
 
+/*
+
+git add advJsPart1.js  
+git commit -m "pending questions object-classes"
+git push
+
+*/
 
 
+// pending questions object-classes
 
-// pending questions
