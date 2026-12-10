@@ -27,3 +27,6 @@ function calculateAge(year, month){
 }
 
 console.log(calculateAge(2005, 9));
+
+//
+
