@@ -10,5 +10,9 @@ function curryOuter(x){
     }
 }
 
-console.log(curryOuter(5)(6));         
+console.log(curryOuter(5)(6));        
+
+// 
+
+
 
