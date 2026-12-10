@@ -8,4 +8,5 @@
 
 // hof (higher order function) : takes function (this argument function is known as callback) as an argument
 
+// hof
 
