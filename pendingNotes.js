@@ -1,0 +1,1 @@
+// how this resolves lexically when using arrow function (normally it refers to the call side but in arrow function there is an exception)
