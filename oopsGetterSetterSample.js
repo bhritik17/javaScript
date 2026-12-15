@@ -2,6 +2,11 @@ class Bike{
     #name;
     #average;
 
+    constructor(bikeName,bikeAverage){
+        this.#name = bikeName;
+        this.#average = bikeAverage;
+    }
+
     set name(bikeName){
         this.#name = bikeName;
     }
