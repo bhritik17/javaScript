@@ -1,3 +1,4 @@
+
 const product = {name : "iphone", price : 100000};
 console.log(product);  // gives object (Set of key value pairs)
 // console.log(name);  // gives error
