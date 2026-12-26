@@ -53,6 +53,56 @@ in getter-setter function, we can write logic for updation.
 we can use this method by creating manual function or by using get or set keyword.
 
 
+class is just a wrapper over functions, it was introduced later on, class keyword is not primitive in relation to js.
+Static variable are associated with class not with objects, no we can us that member function or data member outside the class also.
+Builder and this. are two different objects, we use builder just for the reference to share values.
+We use builder to improve our code and syntax, Same way we use nested class so we r not ended up making
+any object that we don't need to create before validation.
+In nested class, first we make builder object then we return builder object
+and call to our main class constructor only after the validation of the builder object values
+the main class object will get created.
+
+In a nutshell, we use builder to so we dont have to create multiple variable we can pass multiple values at once to the builder.
+About nested class, we use it so we are not ending up creating any object without validation.
+
+This is the correct way to create classes and object, Always use this.
+
+GRPC
+
+making variable private in class so no once can access it and allocate random values.
+
+
+Object Destructuring : Object is a set of key-value pairs, we separate variables individually.
+
+const product = {name : "iphone", price : 100000};
+console.log(product);  // gives object (Set of key value pairs)
+// console.log(name);  // gives error
+// console.log(price);  // gives error
+const {name, price} = product; // object destructuring : unpack and create new variables
+console.log(product);  // object remains same
+console.log(name);  // new variable
+console.log(price);  // new variable
+
+also, its not mandatory to unpack all the variables
+
+If we want to embedd the property of one object to another so we can use spread operator const newObj = {key:value, ...oldObj}
+basically we are destructuring one object from one object into another using spread operator
+
+Nested Destructuting:
+const product = {productId : {productId1 : {productId2 : {productId3 : {nestedVariable : "nestedVariable"}}}}}
+// console.log(nestedVariable); // gives error - variable is not created yet
+const {productId : {productId1 : {productId2 : {productId3 : {nestedVariable}}}}} = product; // object destructuring
+console.log(nestedVariable);
+
+rest operator is same as spread operator : ...
+rest is opposite to spread, spread unpacks while rest combines
+
+Array Destructuring, based on sequencing or indexing  []
+
+
+
+
+
 
 
 
